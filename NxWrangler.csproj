@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>nxwrangler</AssemblyName>
+    <Version>0.1.0</Version>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="lib-nx-kit" Version="0.2.2" />
+    <PackageReference Include="LibHac" Version="0.19.0" />
+  </ItemGroup>
+
+</Project>
+
