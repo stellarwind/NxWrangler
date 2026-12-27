@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/nxwrangler.png" width="220" alt="NxWrangler fox lifting data layers from an archive box"></p>
+<p align="center"><img src="assets/nxwrangler.png" width="220" alt="NxWrangler geometric cowboy fox emerging from an archive box"></p>
 <h1 align="center">NxWrangler</h1>
 
 Extract RomFS and ExeFS from Nintendo Switch NSP and NSZ packages. Supply a matching update to extract the patched files in one pass.
