@@ -1,4 +1,5 @@
-# NxWrangler
+<p align="center"><img src="assets/nxwrangler.png" width="220" alt="NxWrangler fox lifting data layers from an archive box"></p>
+<h1 align="center">NxWrangler</h1>
 
 Extract RomFS and ExeFS from Nintendo Switch NSP and NSZ packages. Supply a matching update to extract the patched files in one pass.
 
@@ -46,3 +47,4 @@ python test.py bin/publish/nxwrangler.exe
 ~~~
 
 NxWrangler uses [LibHac](https://www.nuget.org/packages/LibHac/0.19.0) for filesystems and [lib-nx-kit](https://github.com/Nickel42/lib-nx-kit) for [NCZ decompression](https://github.com/nicoboss/nsz/blob/master/docs/formats.md). See Libraries.txt, dotnet-license.txt and ThirdPartyNotices.txt for dependency notices.
+
