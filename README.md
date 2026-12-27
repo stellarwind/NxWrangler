@@ -3,9 +3,6 @@
 
 Extract RomFS and ExeFS from Nintendo Switch NSP and NSZ packages. Supply a matching update to extract the patched files in one pass.
 
-> [!NOTE]
-> 🤠 **NxWrangler is 100% vibe-coded.** AI wrote the app and its tests. So far, testing has only covered synthetic game packages.
-
 ## Windows x64
 
 Download the ZIP from [Releases](https://github.com/stellarwind/NxWrangler/releases/latest), extract it, and open PowerShell in that folder. The executable includes the .NET runtime.
@@ -51,3 +48,6 @@ python test.py bin/publish/nxwrangler.exe
 
 NxWrangler uses [LibHac](https://www.nuget.org/packages/LibHac/0.19.0) for filesystems and [lib-nx-kit](https://github.com/Nickel42/lib-nx-kit) for [NCZ decompression](https://github.com/nicoboss/nsz/blob/master/docs/formats.md). See Libraries.txt, dotnet-license.txt and ThirdPartyNotices.txt for dependency notices.
 
+## Disclaimer
+
+🤠 **NxWrangler is 100% vibe-coded.** AI wrote the app and its tests.

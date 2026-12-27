@@ -49,6 +49,20 @@ with tempfile.TemporaryDirectory() as tmp:
     def run(name,*args,ok=True):
         r=subprocess.run([exe,name,*args],cwd=root)
         assert (r.returncode==0)==ok
+    # CLI parsing and exit status should be independent of package contents.
+    def check_cli(args, expected, message):
+        result = subprocess.run([exe, *args], cwd=root, capture_output=True, text=True)
+        assert result.returncode == expected, result
+        assert message in result.stdout + result.stderr, result
+
+    check_cli([], 2, "nxwrangler input")
+    check_cli(["--help"], 0, "--update")
+    check_cli(["a.nsp", "--keys"], 1, "Missing option value")
+    check_cli(["a.nsp", "--raw", "--keep"], 1, "only one extraction mode")
+    check_cli(["a.nsp", "--unpack", "-u", "b.nsz"], 1, "separate update")
+    check_cli(["a.nsp", "--update", "a.nsp"], 1, "separate update")
+    check_cli(["a.nsp", "-u", "b.nsz", "-u", "c.nsp"], 1, "only one update")
+
     raw=nca()
     ncz=raw[:16384]+b"NCZSECTN"+pack("<QQQQQ",1,16384,len(raw)-16384,1,0)+bytes(32)+zstd.compress(raw[16384:])
     (root/"a.nsz").write_bytes(pfs({"game.ncz":ncz,"info.txt":b"OK"}))
